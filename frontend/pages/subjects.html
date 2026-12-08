@@ -1,0 +1,41 @@
+<section id="tab-subjects" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <h1>Matières</h1>
+                  <p>
+                    Créez le catalogue de matières de votre établissement, puis
+                    associez-les aux filières avec leur coefficient.
+                  </p>
+                </div>
+              </div>
+
+              <div class="subject-stack">
+                <section class="panel" aria-labelledby="subjectFormTitle">
+                  <div class="panel-head">
+                    <h2 id="subjectFormTitle">Nouvelle matière</h2>
+                  </div>
+                  <form id="subjectForm" class="inline-form">
+                    <div class="field">
+                      <label for="subjectName">Nom</label>
+                      <input type="text" id="subjectName" placeholder="Algorithmique" required />
+                    </div>
+                    <div class="field">
+                      <label for="subjectCode">Code</label>
+                      <input type="text" id="subjectCode" placeholder="ALGO" required />
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                      <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                      Ajouter
+                    </button>
+                  </form>
+                </section>
+
+                <section class="panel" aria-labelledby="subjectsListTitle">
+                  <div class="panel-head">
+                    <h2 id="subjectsListTitle">Toutes les matières</h2>
+                    <span class="badge" id="subjectCount">0</span>
+                  </div>
+                  <ul id="subjectList" class="data-list subject-list"></ul>
+                </section>
+              </div>
+            </section>

@@ -1,0 +1,260 @@
+<section id="tab-exams" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <h1>Examens</h1>
+                  <p>
+                    Préparez un examen, ajoutez ses consignes de correction et
+                    retrouvez-les dans vos filières.
+                  </p>
+                </div>
+                <button class="btn btn-primary" id="newExamBtn" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  Nouvel examen
+                </button>
+              </div>
+
+              <div class="workspace-grid exams-grid">
+                <section class="panel" aria-labelledby="examFormTitle" id="examFormPanel">
+                  <div class="panel-head">
+                    <div>
+                      <span class="panel-eyebrow" id="examFormEyebrow">Configuration</span>
+                      <h2 id="examFormTitle">Nouvel examen</h2>
+                    </div>
+                  </div>
+
+                  <form id="examForm">
+                    <ol class="stepper" aria-label="Étapes de création">
+                      <li>
+                        <button type="button" class="step-btn active" data-step="1" aria-current="step">
+                          <span>1</span>
+                          Examen
+                        </button>
+                      </li>
+                      <li>
+                        <button type="button" class="step-btn" data-step="2">
+                          <span>2</span>
+                          Correction
+                        </button>
+                      </li>
+                    </ol>
+
+                    <fieldset id="examStep1" class="form-section">
+                      <div class="form-grid">
+                        <div class="field span-2">
+                          <label for="examTitle">Titre de l'examen</label>
+                          <input type="text" id="examTitle" placeholder="Examen final — Semestre 1" required />
+                        </div>
+                        <div class="field">
+                          <label for="examDate">Date</label>
+                          <input type="date" id="examDate" required />
+                        </div>
+                        <div class="field">
+                          <label for="examMarks">Barème total</label>
+                          <input
+                            type="number"
+                            id="examMarks"
+                            step="0.01"
+                            min="0.01"
+                            placeholder="20"
+                            required
+                          />
+                        </div>
+                        <div class="field">
+                          <label for="examTeacher">Enseignant</label>
+                          <select id="examTeacher"></select>
+                          <p class="field-hint" id="examTeacherHint" hidden>
+                            Invitez un enseignant depuis l'onglet Équipe.
+                          </p>
+                        </div>
+                        <div class="field">
+                          <label for="examOption">Classe / filière</label>
+                          <select id="examOption" required></select>
+                          <p class="field-hint" id="examOptionHint" hidden>
+                            Créez une filière depuis l'onglet Filières.
+                          </p>
+                        </div>
+                        <div class="field">
+                          <label for="examSubject">Matière</label>
+                          <select id="examSubject" required></select>
+                          <p class="field-hint" id="examSubjectHint" hidden>
+                            Créez une matière depuis l'onglet Matières.
+                          </p>
+                        </div>
+                        <div class="field">
+                          <label for="examCoefficient">Coefficient</label>
+                          <input
+                            type="text"
+                            id="examCoefficient"
+                            value="Sélectionnez une matière"
+                            readonly
+                          />
+                        </div>
+                        <div class="field span-2">
+                          <label for="examQuestionFile">Sujet de l'examen <span aria-hidden="true">*</span></label>
+                          <input
+                            type="file"
+                            id="examQuestionFile"
+                            accept=".pdf,.doc,.docx,image/png,image/jpeg"
+                            required
+                          />
+                          <p class="field-hint">PDF, Word ou image · 10 Mo maximum</p>
+                        </div>
+                      </div>
+                    </fieldset>
+
+                    <fieldset id="examStep2" class="form-section" hidden>
+                      <div class="form-grid">
+                        <div class="field span-2">
+                          <label for="examInstructions">Consignes de correction</label>
+                          <textarea
+                            id="examInstructions"
+                            rows="5"
+                            placeholder="Ex. : Exercice 1 (4 points) : démonstration obligatoire, sinon 0 point. Une démarche logique avec une erreur de calcul subtile vaut 1 point. Exercice 2 (2 points)."
+                            required
+                          ></textarea>
+                          <p class="field-hint">
+                            L'IA utilisera ces consignes pour proposer une note. La
+                            validation reste manuelle.
+                          </p>
+                        </div>
+                        <div class="field">
+                          <label for="examGuideVersion">Version du guide</label>
+                          <input type="number" id="examGuideVersion" value="1" min="1" required />
+                        </div>
+                        <div class="field span-2">
+                          <label for="examAnswerFile">Corrigé / réponses <span aria-hidden="true">*</span></label>
+                          <input
+                            type="file"
+                            id="examAnswerFile"
+                            accept=".pdf,.doc,.docx,image/png,image/jpeg"
+                            required
+                          />
+                          <p class="field-hint">PDF, Word ou image · 10 Mo maximum</p>
+                        </div>
+                      </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                      <button type="button" id="examCancelEditBtn" class="btn btn-ghost" hidden>
+                        Annuler la modification
+                      </button>
+                      <button type="button" id="examPrevBtn" class="btn btn-secondary" hidden>
+                        Précédent
+                      </button>
+                      <button type="button" id="examNextBtn" class="btn btn-primary">
+                        Continuer
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                      </button>
+                      <button type="submit" id="examSubmitBtn" class="btn btn-primary" hidden>
+                        Créer l'examen
+                      </button>
+                    </div>
+                  </form>
+                </section>
+
+                <section class="panel" aria-labelledby="examsListTitle">
+                  <div class="panel-head">
+                    <div>
+                      <span class="panel-eyebrow">Catalogue</span>
+                      <h2 id="examsListTitle">Tous les examens</h2>
+                    </div>
+                    <span class="badge" id="examCount">0</span>
+                  </div>
+                  <div class="exam-toolbar">
+                    <label class="search-field" for="examSearch">
+                      <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+                      <span class="sr-only">Rechercher un examen</span>
+                      <input id="examSearch" type="search" placeholder="Rechercher un examen" />
+                    </label>
+                    <label class="filter-field" for="examStatusFilter">
+                      <span class="sr-only">Filtrer par statut</span>
+                      <select id="examStatusFilter">
+                        <option value="">Tous les statuts</option>
+                        <option value="DRAFT">Brouillon</option>
+                        <option value="PUBLISHED">Publié</option>
+                        <option value="CLOSED">Clôturé</option>
+                        <option value="ARCHIVED">Archivé</option>
+                      </select>
+                    </label>
+                  </div>
+                  <div id="examList" class="exam-list"></div>
+                </section>
+              </div>
+
+              <section class="panel correction-workspace" aria-labelledby="correctionTitle">
+                <div class="correction-head">
+                  <div>
+                    <span class="panel-eyebrow">Espace de correction</span>
+                    <h2 id="correctionTitle">Sélectionnez un examen</h2>
+                    <p id="correctionMeta">Les copies et propositions de notes apparaîtront ici.</p>
+                  </div>
+                  <span class="badge badge-primary" id="correctionCount">0 copie</span>
+                </div>
+
+                <div class="correction-toolbar" id="correctionToolbar" hidden>
+                  <div class="correction-status">
+                    <label class="filter-field" for="examStatusSelect">
+                      <span class="sr-only">Statut de l'examen</span>
+                      <select id="examStatusSelect">
+                        <option value="DRAFT">Brouillon</option>
+                        <option value="PUBLISHED">Publié</option>
+                        <option value="CLOSED">Clôturé</option>
+                        <option value="ARCHIVED">Archivé</option>
+                      </select>
+                    </label>
+                    <span class="badge" id="examReferenceStatus">Corrigé à préparer</span>
+                  </div>
+                  <div class="correction-toolbar-actions">
+                    <button class="btn btn-secondary btn-sm" id="prepareReferenceBtn" type="button">
+                      <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+                      <span id="prepareReferenceLabel">Préparer le corrigé</span>
+                    </button>
+                    <button class="btn btn-ghost btn-sm" id="editExamBtn" type="button">
+                      Modifier
+                    </button>
+                    <button class="btn btn-danger-ghost btn-sm" id="deleteExamBtn" type="button">
+                      <svg class="icon" aria-hidden="true"><use href="#i-trash"></use></svg>
+                      Supprimer
+                    </button>
+                  </div>
+                </div>
+
+                <div id="correctionList" class="correction-list"></div>
+
+                <details class="workspace-section" id="submissionImportDetails" hidden>
+                  <summary>
+                    <span>
+                      <svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg>
+                      Importer une copie
+                    </span>
+                    <span class="badge" id="submissionImportBadge">0</span>
+                  </summary>
+                  <div class="workspace-section-body">
+                    <form id="submissionForm" class="inline-form">
+                      <div class="field">
+                        <label for="submissionStudent">Étudiant</label>
+                        <select id="submissionStudent" required></select>
+                      </div>
+                      <div class="field">
+                        <label for="submissionFile">Copie de l'étudiant</label>
+                        <input
+                          type="file"
+                          id="submissionFile"
+                          accept=".pdf,.doc,.docx,image/png,image/jpeg"
+                          required
+                        />
+                      </div>
+                      <button type="submit" class="btn btn-primary">
+                        <svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg>
+                        Importer
+                      </button>
+                    </form>
+                    <p class="field-hint" id="submissionImportHint">
+                      PDF, Word ou image · 10 Mo maximum. L'étudiant doit être inscrit
+                      dans l'établissement.
+                    </p>
+                  </div>
+                </details>
+
+              </section>
+            </section>

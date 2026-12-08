@@ -1,0 +1,7 @@
+/* Entry point — the design system is split by responsibility. */
+@import url("./css/base.css");
+@import url("./css/auth.css");
+@import url("./css/app-shell.css");
+@import url("./css/overview.css");
+@import url("./css/workspaces.css");
+@import url("./css/responsive.css");

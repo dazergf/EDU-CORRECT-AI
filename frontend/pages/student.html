@@ -1,0 +1,105 @@
+<section id="tab-student" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <p class="hero-greeting" id="studentGreeting">Bonjour.</p>
+                  <h1>Mon espace étudiant</h1>
+                  <p>
+                    Déposez vos copies, suivez leur correction et consultez vos
+                    résultats validés.
+                  </p>
+                </div>
+              </div>
+
+              <section class="stat-grid student-stats" aria-label="Mon résumé">
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg>
+                    Copies déposées
+                  </span>
+                  <strong id="studentSubmissionCount">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg>
+                    Notes validées
+                  </span>
+                  <strong id="studentValidatedCount">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+                    Moyenne de filière
+                  </span>
+                  <strong id="studentAverage">—</strong>
+                </article>
+              </section>
+
+              <div class="workspace-grid student-workspace">
+                <section class="panel" aria-labelledby="studentSubmitTitle">
+                  <div class="panel-head">
+                    <div>
+                      <span class="panel-eyebrow">Dépôt</span>
+                      <h2 id="studentSubmitTitle">Déposer une copie</h2>
+                    </div>
+                  </div>
+                  <form id="studentSubmissionForm" class="form-grid">
+                    <div class="field span-2">
+                      <label for="studentExam">Examen</label>
+                      <select id="studentExam" required></select>
+                      <p class="field-hint" id="studentExamHint" hidden>
+                        Aucun examen publié n'est disponible pour votre filière.
+                      </p>
+                    </div>
+                    <div class="field span-2">
+                      <label for="studentSubmissionFile">Votre copie</label>
+                      <input
+                        type="file"
+                        id="studentSubmissionFile"
+                        accept=".pdf,.doc,.docx,image/png,image/jpeg"
+                        required
+                      />
+                      <p class="field-hint">PDF, Word ou image · 10 Mo maximum</p>
+                    </div>
+                    <div class="form-actions span-2">
+                      <button type="submit" class="btn btn-primary" id="studentSubmitBtn">
+                        <svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg>
+                        Envoyer ma copie
+                      </button>
+                    </div>
+                  </form>
+                </section>
+
+                <section class="panel" aria-labelledby="studentCopiesTitle">
+                  <div class="panel-head">
+                    <div>
+                      <span class="panel-eyebrow">Suivi</span>
+                      <h2 id="studentCopiesTitle">Mes copies</h2>
+                    </div>
+                    <span class="badge" id="studentCopiesBadge">0</span>
+                  </div>
+                  <div id="studentSubmissionList" class="data-list"></div>
+                </section>
+              </div>
+
+              <div class="split-panels">
+                <section class="panel" aria-labelledby="studentSubjectsTitle">
+                  <div class="panel-head">
+                    <div>
+                      <h2 id="studentSubjectsTitle">Mes moyennes par matière</h2>
+                      <p class="panel-sub">Calculées après validation des notes.</p>
+                    </div>
+                  </div>
+                  <div id="studentSubjectResults" class="data-list"></div>
+                </section>
+
+                <section class="panel" aria-labelledby="studentOptionTitle">
+                  <div class="panel-head">
+                    <div>
+                      <h2 id="studentOptionTitle">Ma moyenne de filière</h2>
+                      <p class="panel-sub">Moyenne pondérée par les coefficients.</p>
+                    </div>
+                  </div>
+                  <div id="studentOptionResults" class="data-list"></div>
+                </section>
+              </div>
+            </section>

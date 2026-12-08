@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="correction-sequence-1" name="Correction Sequence">
+    <mxGraphModel dx="800" dy="700" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="800" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="seq-title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" value="EDU-CORRECT-AI — Correction Sequence" vertex="1">
+          <mxGeometry height="32" width="900" x="50" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-teacher" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="Teacher" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-backend" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;" value="Backend API" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-cs" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="Correction Service" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-ai" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="AI Provider" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-model" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="Multimodal Model" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-scoring" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#EDE9FE;strokeColor=#7C3AED;fontColor=#4C1D95;" value="Scoring Engine" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-db" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=14;fontStyle=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#334155;" value="Database" vertex="1">
+          <mxGeometry height="30" width="180" x="60" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e1" edge="1" parent="1" source="seq-teacher" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-backend" value="POST /submissions/{id}/correct - 202 Accepted">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e2" edge="1" parent="1" source="seq-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-cs" value="correct_submission(submission_id, provider)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e3" edge="1" parent="1" source="seq-cs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-ai" value="correct(document_uri, reference, instructions)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e4" edge="1" parent="1" source="seq-ai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-model" value="analyze(image, guide, answers) -> structured JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e5" edge="1" parent="1" source="seq-model" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-ai" value="ExamCorrectionResult - awarded scores">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e6" edge="1" parent="1" source="seq-ai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-cs" value="validated correction">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e7" edge="1" parent="1" source="seq-cs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-scoring" value="validate_and_score(result, total_marks)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e8" edge="1" parent="1" source="seq-scoring" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-cs" value="score + details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e9" edge="1" parent="1" source="seq-cs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-db" value="persist ExamGrade (AI_PROPOSED)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e10" edge="1" parent="1" source="seq-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-scoring" value="validate_grade / can_validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-e11" edge="1" parent="1" source="seq-scoring" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="seq-backend" value="VALIDATED / REJECTED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

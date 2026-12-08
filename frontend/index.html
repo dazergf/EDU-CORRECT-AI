@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#060911" />
+    <meta name="description" content="Tableau de bord de correction assistée par IA." />
+    <title>Vue d'ensemble — EDU-CORRECT-AI</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function(){try{if(document.documentElement.dataset.theme) return; var t=localStorage.getItem('educorrect-theme'); document.documentElement.dataset.theme = t || 'dark';}catch(e){if(!document.documentElement.dataset.theme) document.documentElement.dataset.theme='dark';}})();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./js/theme.js" defer></script>
+  </head>
+  <body class="app-body">
+    <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-mark" viewBox="0 0 24 24">
+        <path d="M6 3h9l4 4v14H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" />
+        <path d="M15 3v5h5" />
+        <path d="m9 14 2 2 4-4" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1.5" />
+        <rect x="14" y="3" width="7" height="7" rx="1.5" />
+        <rect x="3" y="14" width="7" height="7" rx="1.5" />
+        <rect x="14" y="14" width="7" height="7" rx="1.5" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+        <path d="m3 13 9 5 9-5" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z" />
+        <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" />
+      </symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24">
+        <rect x="5" y="4" width="14" height="17" rx="2" />
+        <path d="M9 4.5V3h6v1.5" />
+        <path d="m9 13 2 2 4-4" />
+      </symbol>
+      <symbol id="i-users" viewBox="0 0 24 24">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </symbol>
+      <symbol id="i-logout" viewBox="0 0 24 24">
+        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+        <path d="m16 17 5-5-5-5" />
+        <path d="M21 12H9" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14" />
+        <path d="M5 12h14" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="m13 6 6 6-6 6" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="m8.5 12 2.4 2.4 4.6-4.8" />
+      </symbol>
+      <symbol id="i-alert-circle" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 8v5" />
+        <path d="M12 16.5h.01" />
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 11v5" />
+        <path d="M12 7.5h.01" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="6.5" />
+        <path d="m16 16 4 4" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="m6 6 12 12" />
+        <path d="M18 6 6 18" />
+      </symbol>
+      <symbol id="i-school" viewBox="0 0 24 24">
+        <path d="m3 9 9-5 9 5-9 5-9-5Z" />
+        <path d="M7 11v5c0 1.7 2.2 3 5 3s5-1.3 5-3v-5" />
+      </symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <path d="M8 3v4" />
+        <path d="M16 3v4" />
+        <path d="M3 10h18" />
+      </symbol>
+      <symbol id="i-award" viewBox="0 0 24 24">
+        <circle cx="12" cy="9" r="5" />
+        <path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3.5" />
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M20 15.2A8.5 8.5 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z" />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 16V4" />
+        <path d="m7 9 5-5 5 5" />
+        <path d="M5 20h14" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path d="M6 3h9l4 4v14H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" />
+        <path d="M15 3v5h5" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4 7h16" />
+        <path d="M10 11v6" />
+        <path d="M14 11v6" />
+        <path d="M6 7l1 13h10l1-13" />
+        <path d="M9 7V4h6v3" />
+      </symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24">
+        <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+        <path d="M21 4v5h-5" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#mainContent">Aller au contenu</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigation principale">
+        <a class="brand" href="./index.html" aria-label="EDU-CORRECT-AI, accueil">
+          <span class="brand-text">
+            <strong>EDU-CORRECT-AI</strong>
+            <small>Correction assistée</small>
+          </span>
+        </a>
+
+        <div class="institution-chip">
+          <span class="institution-logo" id="sidebarInstitutionLogo" aria-hidden="true">
+            <svg class="icon"><use href="#i-school"></use></svg>
+          </span>
+          <div>
+            <span>Établissement</span>
+            <strong id="sidebarInstitutionName">Chargement…</strong>
+          </div>
+        </div>
+
+        <nav class="side-nav" aria-label="Sections du tableau de bord">
+          <button class="nav-item tab-btn active" type="button" data-tab="overview" data-roles="admin teacher" aria-current="page">
+            <svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>
+            <span>Vue d'ensemble</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="options" data-roles="admin teacher">
+            <svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg>
+            <span>Filières</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="subjects" data-roles="admin teacher">
+            <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+            <span>Matières</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="exams" data-roles="admin teacher">
+            <svg class="icon" aria-hidden="true"><use href="#i-clipboard"></use></svg>
+            <span>Examens</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="results" data-roles="admin teacher">
+            <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+            <span>Résultats</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="team" data-roles="admin teacher">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+            <span>Équipe</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="students" data-roles="admin teacher">
+            <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+            <span>Étudiants</span>
+          </button>
+          <button class="nav-item tab-btn" type="button" data-tab="student" data-roles="student">
+            <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+            <span>Mon espace</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="user-card">
+            <span class="avatar" id="sidebarUserInitials">…</span>
+            <div>
+              <strong id="sidebarUserName">Chargement…</strong>
+              <span id="sidebarUserRole">—</span>
+            </div>
+          </div>
+          <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème" style="margin-bottom:8px;"></button>
+          <button id="logoutBtn" class="btn btn-sidebar-ghost btn-block" type="button">
+            <svg class="icon" aria-hidden="true"><use href="#i-logout"></use></svg>
+            Déconnexion
+          </button>
+        </div>
+      </aside>
+
+      <div class="app-main">
+        <header class="mobile-topbar">
+          <a class="brand-mobile" href="./index.html" aria-label="EDU-CORRECT-AI, accueil">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="./icon.svg" alt="" />
+            </span>
+            <strong>EDU-CORRECT-AI</strong>
+          </a>
+          <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème"></button>
+          <span class="avatar avatar-sm" id="mobileUserInitials">…</span>
+          <button id="mobileLogoutBtn" class="icon-btn mobile-logout" type="button" aria-label="Se déconnecter" title="Déconnexion">
+            <svg class="icon" aria-hidden="true"><use href="#i-logout"></use></svg>
+          </button>
+        </header>
+
+        <main class="content" id="mainContent">
+          <section id="authRedirect" class="panel auth-redirect" hidden>
+            <div class="empty-state">
+              <span class="empty-icon" aria-hidden="true">
+                <svg class="icon"><use href="#i-user"></use></svg>
+              </span>
+              <strong>Connexion requise</strong>
+              <p>Votre session a expiré. Connectez-vous pour retrouver votre espace.</p>
+              <a class="btn btn-primary" href="./login.html">Aller à la connexion</a>
+            </div>
+          </section>
+
+          <div id="bootScreen" class="boot-screen" role="status" aria-live="polite">
+            <span class="spinner" aria-hidden="true"></span>
+            <p>Chargement de votre espace…</p>
+          </div>
+
+          <div id="appView" hidden>
+            <div id="appMount"></div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navigation mobile, faites défiler pour afficher toutes les sections">
+      <button class="bottom-nav-item tab-btn active" type="button" data-tab="overview" data-roles="admin teacher" aria-current="page">
+        <svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>
+        <span>Accueil</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="options" data-roles="admin teacher">
+        <svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg>
+        <span>Filières</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="subjects" data-roles="admin teacher">
+        <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+        <span>Matières</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="exams" data-roles="admin teacher">
+        <svg class="icon" aria-hidden="true"><use href="#i-clipboard"></use></svg>
+        <span>Examens</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="results" data-roles="admin teacher">
+        <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+        <span>Résultats</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="team" data-roles="admin teacher">
+        <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+        <span>Équipe</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="students" data-roles="admin teacher">
+        <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+        <span>Étudiants</span>
+      </button>
+      <button class="bottom-nav-item tab-btn" type="button" data-tab="student" data-roles="student">
+        <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+        <span>Mon espace</span>
+      </button>
+    </nav>
+
+    <div
+      class="toast-region"
+      id="toastRegion"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

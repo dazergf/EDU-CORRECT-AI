@@ -1,0 +1,154 @@
+<section id="tab-overview" class="tab-panel">
+              <div class="hero">
+                <div>
+                  <p class="hero-greeting" id="heroGreeting">Bonjour.</p>
+                  <h1 id="heroTitle">Votre établissement, prêt à corriger.</h1>
+                  <p class="hero-text" id="heroText">
+                    Configurez vos filières, invitez votre équipe et lancez votre
+                    première correction.
+                  </p>
+                  <div class="hero-actions">
+                    <button class="btn btn-primary" id="heroPrimaryBtn" type="button">
+                      Continuer la configuration
+                    </button>
+                    <button class="btn btn-secondary" id="heroSecondaryBtn" type="button">
+                      Voir les filières
+                    </button>
+                  </div>
+                </div>
+                <div class="hero-aside">
+                  <img class="hero-logo" src="./icon.svg" alt="Logo EDU-CORRECT-AI" />
+                </div>
+              </div>
+
+              <div class="overview-grid">
+                <section class="panel" id="onboardingPanel" aria-labelledby="onboardingTitle">
+                  <div class="panel-head">
+                    <div>
+                      <h2 id="onboardingTitle">Configurez votre établissement</h2>
+                      <p class="panel-sub" id="onboardingSub">
+                        Cinq étapes pour lancer votre première correction.
+                      </p>
+                    </div>
+                    <div class="progress-meta">
+                      <strong id="onboardingProgressText">0 / 5</strong>
+                      <span>étapes</span>
+                    </div>
+                  </div>
+                  <div
+                    class="progress"
+                    id="onboardingProgress"
+                    role="progressbar"
+                    aria-labelledby="onboardingTitle"
+                    aria-valuemin="0"
+                    aria-valuemax="5"
+                    aria-valuenow="0"
+                  >
+                    <span id="onboardingProgressBar"></span>
+                  </div>
+                  <ol class="onboarding-steps" id="onboardingSteps"></ol>
+                  <div class="onboarding-footer" id="onboardingFooter">
+                    <button class="btn btn-ghost btn-sm" id="dismissOnboardingBtn" type="button">
+                      Explorer librement
+                    </button>
+                  </div>
+                </section>
+
+                <aside class="overview-side">
+                  <section class="panel" aria-labelledby="profileTitle">
+                    <div class="panel-head">
+                      <h2 id="profileTitle">Votre établissement</h2>
+                    </div>
+                    <div class="profile-institution">
+                      <span class="institution-logo" id="profileInstitutionLogo" aria-hidden="true">
+                        <svg class="icon"><use href="#i-school"></use></svg>
+                      </span>
+                      <div>
+                        <strong id="profileInstitutionName">Chargement…</strong>
+                        <span>Espace de correction</span>
+                      </div>
+                    </div>
+                    <div class="profile-rows">
+                      <div class="profile-row">
+                        <span>Compte</span>
+                        <strong id="profileUserName">—</strong>
+                      </div>
+                      <div class="profile-row">
+                        <span>Rôle</span>
+                        <span class="badge badge-primary" id="profileUserRole">—</span>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="panel onboarding-collapsed" id="onboardingCollapsed" hidden>
+                    <div>
+                      <strong id="collapsedOnboardingTitle">Mise en route en pause</strong>
+                      <span id="collapsedOnboardingText">Reprenez quand vous voulez.</span>
+                    </div>
+                    <button class="btn btn-secondary btn-sm" id="reopenOnboardingBtn" type="button">
+                      Reprendre
+                    </button>
+                  </section>
+                </aside>
+              </div>
+
+              <section class="stat-grid" aria-label="Chiffres clés">
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg>
+                    Filières
+                  </span>
+                  <strong id="statOptions">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+                    Matières
+                  </span>
+                  <strong id="statSubjects">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-clipboard"></use></svg>
+                    Examens
+                  </span>
+                  <strong id="statExams">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+                    Enseignants
+                  </span>
+                  <strong id="statTeachers">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+                    Étudiants
+                  </span>
+                  <strong id="statStudents">0</strong>
+                </article>
+              </section>
+
+              <div class="split-panels">
+                <section class="panel" aria-labelledby="recentOptionsTitle">
+                  <div class="panel-head">
+                    <h2 id="recentOptionsTitle">Filières récentes</h2>
+                    <button class="btn btn-ghost btn-sm" type="button" data-goto="options">
+                      Tout voir
+                    </button>
+                  </div>
+                  <div id="recentOptions" class="data-list"></div>
+                </section>
+
+                <section class="panel" aria-labelledby="recentExamsTitle">
+                  <div class="panel-head">
+                    <h2 id="recentExamsTitle">Examens récents</h2>
+                    <button class="btn btn-ghost btn-sm" type="button" data-goto="exams">
+                      Tout voir
+                    </button>
+                  </div>
+                  <div id="recentExams" class="data-list"></div>
+                </section>
+              </div>
+            </section>

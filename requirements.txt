@@ -1,0 +1,13 @@
+pytest==9.2.0
+httpx==0.29.0
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+alembic==1.20.1
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+python-multipart==0.0.34
+passlib[bcrypt]==1.9.6
+PyJWT==2.15.1
+ruff==0.17.6
+mypy==2.4.1

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+
+# Local runtime data
+uploads/*
+!uploads/.gitkeep
+test.db
+*.sqlite
+*.sqlite3
+
+# Local sample documents and archives
+/*.pdf
+favicon_io.zip
+
+# QA artifacts / browser profiles
+.qa/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

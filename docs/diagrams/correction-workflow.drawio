@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="correction-workflow-1" name="Correction Workflow">
+    <mxGraphModel dx="1000" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wf-title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" value="EDU-CORRECT-AI — Correction Workflow" vertex="1">
+          <mxGeometry height="32" width="900" x="50" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-1" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="Teacher creates the exam" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-2" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="Teacher uploads the correction guide" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-3" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="AI analyzes the correction reference" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-4" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="Teacher uploads student copies" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-5" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="Teacher selects the AI provider and multimodal model" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-6" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="Teacher starts the multimodal AI correction" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-7" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="AI proposes a grade (AI_PROPOSED) - human review" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-8" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;" value="Teacher validates or rejects the grade" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-9" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#EDE9FE;strokeColor=#7C3AED;fontColor=#4C1D95;" value="Subject / option averages computed" vertex="1">
+          <mxGeometry height="64" width="420" x="290" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e1" edge="1" parent="1" source="wf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e2" edge="1" parent="1" source="wf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e3" edge="1" parent="1" source="wf-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e4" edge="1" parent="1" source="wf-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e5" edge="1" parent="1" source="wf-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e6" edge="1" parent="1" source="wf-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e7" edge="1" parent="1" source="wf-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-e8" edge="1" parent="1" source="wf-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

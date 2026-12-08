@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="system-architecture-1" name="System Architecture">
+    <mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="arch-title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" value="EDU-CORRECT-AI — System Architecture" vertex="1">
+          <mxGeometry height="32" width="900" x="250" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-frontend" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="Frontend — static HTML/CSS/vanilla JS" vertex="1">
+          <mxGeometry height="160" width="280" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-backend" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;" value="Backend API — FastAPI (routers, services)" vertex="1">
+          <mxGeometry height="160" width="300" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-ai" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="AI Provider Layer — multimodal correction" vertex="1">
+          <mxGeometry height="160" width="280" x="680" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-db" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#EDE9FE;strokeColor=#7C3AED;fontColor=#4C1D95;" value="Database — PostgreSQL" vertex="1">
+          <mxGeometry height="160" width="220" x="1020" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-storage" parent="1" style="shape=rectangle;rounded=1;arcSize=8;html=1;align=center;verticalAlign=middle;spacingTop=8;spacingBottom=8;fontSize=13;fontStyle=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#334155;" value="File storage — uploads/" vertex="1">
+          <mxGeometry height="120" width="220" x="1020" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-e1" edge="1" parent="1" source="arch-frontend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="arch-backend" value="REST / JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-e2" edge="1" parent="1" source="arch-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="arch-ai" value="multimodal correction">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-e3" edge="1" parent="1" source="arch-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="arch-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arch-e4" edge="1" parent="1" source="arch-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=11;fontStyle=2;labelBackgroundColor=default;endArrow=block;endFill=0;endSize=14;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="arch-storage" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

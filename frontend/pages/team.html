@@ -1,0 +1,52 @@
+<section id="tab-team" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <h1>Équipe</h1>
+                  <p>
+                    Invitez les enseignants. Chaque personne reçoit un accès
+                    adapté à son rôle.
+                  </p>
+                </div>
+              </div>
+
+              <section class="panel" aria-labelledby="teachersTitle">
+                  <div class="panel-head">
+                    <h2 id="teachersTitle">Enseignants</h2>
+                    <span class="badge" id="teacherCount">0</span>
+                  </div>
+                  <div id="teacherList" class="data-list team-list"></div>
+
+                  <div data-admin-only>
+                    <hr class="divider" />
+
+                    <h3>Inviter un enseignant</h3>
+                    <form id="inviteTeacherForm" class="form-grid">
+                      <div class="field">
+                        <label for="teacherName">Nom complet</label>
+                        <input type="text" id="teacherName" placeholder="Nom de l'enseignant" required />
+                      </div>
+                      <div class="field">
+                        <label for="teacherStaffNo">Numéro enseignant</label>
+                        <input type="text" id="teacherStaffNo" placeholder="ENS-002" required />
+                      </div>
+                      <div class="field span-2">
+                        <label for="teacherEmail">Email</label>
+                        <input type="email" id="teacherEmail" placeholder="enseignant@etablissement.fr" required />
+                      </div>
+                      <div class="field span-2">
+                        <label for="teacherPassword">Mot de passe provisoire</label>
+                        <input
+                          type="password"
+                          id="teacherPassword"
+                          autocomplete="new-password"
+                          placeholder="Au moins 6 caractères"
+                          required
+                        />
+                      </div>
+                      <div class="form-actions span-2">
+                        <button type="submit" class="btn btn-primary">Inviter l'enseignant</button>
+                      </div>
+                    </form>
+                  </div>
+                </section>
+            </section>

@@ -1,0 +1,122 @@
+<section id="tab-options" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <h1>Filières</h1>
+                  <p>
+                    Une filière regroupe les matières et leurs coefficients. Cliquez
+                    sur une filière pour la configurer.
+                  </p>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <section class="panel" aria-labelledby="optionsListTitle">
+                  <div class="panel-head">
+                    <h2 id="optionsListTitle">Vos filières</h2>
+                    <span class="badge" id="optionCount">0</span>
+                  </div>
+
+                  <form id="optionForm" class="inline-form">
+                    <div class="field">
+                      <label for="optionName">Nom</label>
+                      <input type="text" id="optionName" placeholder="Génie logiciel" required />
+                    </div>
+                    <div class="field">
+                      <label for="optionCode">Code</label>
+                      <input type="text" id="optionCode" placeholder="GL" required />
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                      <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                      Ajouter
+                    </button>
+                  </form>
+
+                  <div id="optionCards" class="option-grid"></div>
+                </section>
+
+                <section class="panel" id="optionDetailPanel" aria-live="polite">
+                  <div id="optionDetailEmpty" class="empty-state">
+                    <span class="empty-icon" aria-hidden="true">
+                      <svg class="icon"><use href="#i-layers"></use></svg>
+                    </span>
+                    <strong>Sélectionnez une filière</strong>
+                    <p>
+                      Choisissez une filière dans la liste pour associer ses
+                      matières, ajuster les coefficients et retrouver ses examens.
+                    </p>
+                  </div>
+
+                  <div id="optionDetail" hidden>
+                    <div class="detail-head">
+                      <div>
+                        <h2 id="selectedOptionTitle">Filière</h2>
+                        <p class="panel-sub" id="selectedOptionMeta">—</p>
+                      </div>
+                      <div class="detail-actions">
+                        <span class="badge badge-primary" id="selectedOptionCode">—</span>
+                        <button class="btn btn-secondary btn-sm" id="editOptionBtn" type="button">
+                          Modifier
+                        </button>
+                        <button class="btn btn-danger-ghost btn-sm" id="deleteOptionBtn" type="button">
+                          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+                          Supprimer
+                        </button>
+                      </div>
+                    </div>
+
+                    <form id="optionEditForm" class="inline-form" hidden>
+                      <div class="field">
+                        <label for="editOptionName">Nom</label>
+                        <input type="text" id="editOptionName" required />
+                      </div>
+                      <div class="field">
+                        <label for="editOptionCode">Code</label>
+                        <input type="text" id="editOptionCode" required />
+                      </div>
+                      <button type="submit" class="btn btn-primary btn-sm">
+                        <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+                        Enregistrer
+                      </button>
+                      <button type="button" class="btn btn-ghost btn-sm" id="cancelEditOptionBtn">
+                        Annuler
+                      </button>
+                    </form>
+
+                    <div class="detail-section">
+                      <h3>Matières et coefficients</h3>
+                      <form id="optionSubjectForm" class="inline-form">
+                        <div class="field">
+                          <label for="optionSubjectSelect">Matière</label>
+                          <select id="optionSubjectSelect" required></select>
+                        </div>
+                        <div class="field">
+                          <label for="optionCoefficient">Coefficient</label>
+                          <input
+                            type="number"
+                            id="optionCoefficient"
+                            step="0.01"
+                            min="0.01"
+                            placeholder="2"
+                            required
+                          />
+                        </div>
+                        <button type="submit" class="btn btn-secondary">
+                          <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                          Associer
+                        </button>
+                      </form>
+                      <ul id="optionSubjectList" class="data-list"></ul>
+                    </div>
+
+                    <div class="detail-section">
+                      <h3>Examens de la filière</h3>
+                      <div id="optionExamList" class="data-list"></div>
+                      <button class="btn btn-secondary btn-sm" id="createExamFromOptionBtn" type="button">
+                        Créer un examen
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                      </button>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </section>

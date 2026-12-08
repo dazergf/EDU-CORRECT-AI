@@ -1,0 +1,109 @@
+<section id="tab-results" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <h1>Résultats</h1>
+                  <p>
+                    Consultez les bulletins de la classe. Toutes les notes validées
+                    des examens de la filière sont prises en compte, et une note
+                    manquante vaut 0.
+                  </p>
+                </div>
+                <button class="btn btn-primary" id="computeResultsBtn" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+                  Calculer les moyennes
+                </button>
+              </div>
+
+              <section class="panel" aria-labelledby="resultsFiltersTitle">
+                <div class="panel-head">
+                  <div>
+                    <span class="panel-eyebrow">Filtres</span>
+                    <h2 id="resultsFiltersTitle">Rechercher un bulletin</h2>
+                  </div>
+                </div>
+                <form id="resultsFilterForm" class="inline-form results-filter-form">
+                  <div class="field">
+                    <label for="resultsSearch">Recherche par nom</label>
+                    <input
+                      type="search"
+                      id="resultsSearch"
+                      placeholder="Nom de l'étudiant"
+                      autocomplete="off"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="resultsOptionFilter">Filière</label>
+                    <select id="resultsOptionFilter"></select>
+                  </div>
+                  <div class="field">
+                    <label for="resultsMissingFilter">Notes manquantes</label>
+                    <select id="resultsMissingFilter">
+                      <option value="">Tous les bulletins</option>
+                      <option value="with">Avec notes manquantes</option>
+                      <option value="without">Sans note manquante</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="resultsSort">Trier par</label>
+                    <select id="resultsSort">
+                      <option value="name">Nom (A-Z)</option>
+                      <option value="average-desc">Moyenne décroissante</option>
+                      <option value="average-asc">Moyenne croissante</option>
+                      <option value="missing-desc">Notes manquantes</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="btn btn-secondary">
+                    <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+                    Afficher
+                  </button>
+                </form>
+                <p class="field-hint">
+                  Tous les examens non brouillons de la filière sont pris en compte.
+                  Chaque note est ramenée sur 20 ; une note absente ou non validée
+                  est comptée 0.
+                </p>
+              </section>
+
+              <section class="stat-grid results-stats" aria-label="Résumé des résultats">
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+                    Étudiants
+                  </span>
+                  <strong id="resultsStudentCount">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg>
+                    Notes validées
+                  </span>
+                  <strong id="resultsGradeCount">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-alert-circle"></use></svg>
+                    Notes manquantes
+                  </span>
+                  <strong id="resultsMissingCount">0</strong>
+                </article>
+                <article class="stat">
+                  <span class="stat-label">
+                    <svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg>
+                    Moyenne de classe
+                  </span>
+                  <strong id="resultsClassAverage">—</strong>
+                </article>
+              </section>
+
+              <section class="panel results-bulletins" aria-labelledby="bulletinsTitle">
+                <div class="panel-head">
+                  <div>
+                    <span class="panel-eyebrow">Bulletins</span>
+                    <h2 id="bulletinsTitle">Bulletins de la classe</h2>
+                    <p class="panel-sub" id="bulletinsSub">Aucun bulletin disponible pour l'instant.</p>
+                  </div>
+                  <span class="badge" id="bulletinsCount">0 bulletin</span>
+                </div>
+                <div id="bulletinList" class="bulletin-list"></div>
+              </section>
+            </section>

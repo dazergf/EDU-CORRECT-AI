@@ -1,0 +1,58 @@
+<section id="tab-students" class="tab-panel">
+              <div class="page-head">
+                <div>
+                  <h1>Étudiants</h1>
+                  <p>
+                    Inscrivez les étudiants et rattachez-les à leur filière.
+                  </p>
+                </div>
+              </div>
+
+              <section class="panel" aria-labelledby="studentsTitle">
+                <div class="panel-head">
+                  <h2 id="studentsTitle">Étudiants</h2>
+                  <span class="badge" id="studentCount">0</span>
+                </div>
+                <div id="studentList" class="data-list team-list"></div>
+
+                <div data-admin-only>
+                  <hr class="divider" />
+
+                  <h3>Inscrire un étudiant</h3>
+                  <form id="inviteStudentForm" class="form-grid">
+                    <div class="field">
+                      <label for="studentName">Nom complet</label>
+                      <input type="text" id="studentName" placeholder="Nom de l'étudiant" required />
+                    </div>
+                    <div class="field">
+                      <label for="studentRegistrationNo">Numéro étudiant</label>
+                      <input type="text" id="studentRegistrationNo" placeholder="ETU-001" required />
+                    </div>
+                    <div class="field span-2">
+                      <label for="studentEmail">Email</label>
+                      <input type="email" id="studentEmail" placeholder="etudiant@etablissement.fr" required />
+                    </div>
+                    <div class="field span-2">
+                      <label for="studentPassword">Mot de passe provisoire</label>
+                      <input
+                        type="password"
+                        id="studentPassword"
+                        autocomplete="new-password"
+                        placeholder="Au moins 6 caractères"
+                        required
+                      />
+                    </div>
+                    <div class="field span-2">
+                      <label for="studentOption">Filière</label>
+                      <select id="studentOption" required></select>
+                      <p class="field-hint" id="studentOptionHint" hidden>
+                        Créez d'abord une filière depuis l'onglet Filières.
+                      </p>
+                    </div>
+                    <div class="form-actions span-2">
+                      <button type="submit" class="btn btn-primary">Inscrire l'étudiant</button>
+                    </div>
+                  </form>
+                </div>
+              </section>
+            </section>
