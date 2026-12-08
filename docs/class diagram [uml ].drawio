@@ -14,10 +14,10 @@
           <mxGeometry height="46" width="220" y="28" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-4" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;rounded=1;arcSize=8;fontSize=13;html=1;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="User" vertex="1">
-          <mxGeometry height="92" width="220" x="400" y="100" as="geometry" />
+          <mxGeometry height="144" width="220" x="400" y="100" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-5" parent="Hz2C7-ya3jvrNaphVePN-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=3;overflow=hidden;rotatable=0;html=1;whiteSpace=wrap;fontSize=11;" value="+ id : UUID&lt;br&gt;+ full_name : String&lt;br&gt;+ email : String&lt;br&gt;+ password_hash : String&lt;br&gt;+ is_active : Boolean&lt;br&gt;+ institution_id : UUID&lt;br&gt;+ type : String" vertex="1">
-          <mxGeometry height="64" width="220" y="28" as="geometry" />
+          <mxGeometry height="116" width="220" y="28" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-6" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;rounded=1;arcSize=8;fontSize=13;html=1;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="Teacher" vertex="1">
           <mxGeometry height="56" width="220" x="760" y="100" as="geometry" />
@@ -26,16 +26,16 @@
           <mxGeometry height="28" width="220" y="28" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-8" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;rounded=1;arcSize=8;fontSize=13;html=1;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;" value="Student" vertex="1">
-          <mxGeometry height="56" width="220" x="1180" y="100" as="geometry" />
+          <mxGeometry height="72" width="220" x="1180" y="100" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-9" parent="Hz2C7-ya3jvrNaphVePN-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=3;overflow=hidden;rotatable=0;html=1;whiteSpace=wrap;fontSize=11;" value="+ registration_no : String&lt;br&gt;+ option_id : UUID" vertex="1">
-          <mxGeometry height="28" width="220" y="28" as="geometry" />
+          <mxGeometry height="44" width="220" y="28" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-10" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;rounded=1;arcSize=8;fontSize=13;html=1;strokeWidth=1.5;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="CorrectionGuide" vertex="1">
-          <mxGeometry height="110" width="220" x="400" y="280" as="geometry" />
+          <mxGeometry height="128" width="220" x="400" y="280" as="geometry" />
         </mxCell>
-        <mxCell id="Hz2C7-ya3jvrNaphVePN-11" parent="Hz2C7-ya3jvrNaphVePN-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=3;overflow=hidden;rotatable=0;html=1;whiteSpace=wrap;fontSize=11;" value="+ id : UUID&lt;br&gt;+ version : Integer&lt;br&gt;+ instructions : Text&lt;br&gt;+ rubric : JSON&lt;div&gt;+ correction_file : String&lt;br&gt;+ reference_json : JSON" vertex="1">
-          <mxGeometry height="82" width="220" y="28" as="geometry" />
+        <mxCell id="Hz2C7-ya3jvrNaphVePN-11" parent="Hz2C7-ya3jvrNaphVePN-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=3;overflow=hidden;rotatable=0;html=1;whiteSpace=wrap;fontSize=11;" value="+ id : UUID&lt;br&gt;+ version : Integer&lt;br&gt;+ instructions : Text&lt;br&gt;+ rubric : JSON&lt;br&gt;+ correction_file : String&lt;br&gt;+ reference_json : JSON" vertex="1">
+          <mxGeometry height="100" width="220" y="28" as="geometry" />
         </mxCell>
         <mxCell id="Hz2C7-ya3jvrNaphVePN-12" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;rounded=1;arcSize=8;fontSize=13;html=1;strokeWidth=1.5;fillColor=#FFEDD5;strokeColor=#EA580C;fontColor=#7C2D12;" value="Exam" vertex="1">
           <mxGeometry height="128" width="220" x="760" y="300" as="geometry" />
