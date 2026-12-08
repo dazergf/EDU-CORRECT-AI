@@ -71,6 +71,37 @@ EDU-CORRECT-AI builds on this technological direction while addressing the speci
 
 The long-term vision is to provide an adaptable examination correction solution for educational institutions across Africa and internationally.
 
+## Who Is This Project For?
+
+EDU-CORRECT-AI is designed for any institution that evaluates large volumes of written examinations and wants to replace slow, paper-heavy and repetitive correction with a faster, traceable and AI-assisted digital workflow.
+
+### Target Institutions
+
+- **Schools and high schools** — accelerate end-of-term and national examination correction, reduce the workload of teachers and produce results faster.
+- **Universities and higher-education institutions** — handle large cohorts, multiple subjects and several examination sessions without multiplying manual correction effort.
+- **Training institutes and vocational centers** — automate the assessment of professional and technical examinations while keeping evaluation criteria consistent.
+- **National and regional examination bodies** — process examination campaigns at scale, centralize results and keep a complete digital record of the correction process.
+- **Private schools, tutoring centers and education organizations** — benefit from the same structured correction workflow without building a dedicated IT department.
+- **Teachers and examiners** — spend less time on repetitive scoring, review AI-proposed grades and focus on complex answers and academic decisions.
+- **Students** — receive faster feedback and more consistent, criteria-based evaluation.
+
+### What Institutions Gain
+
+| Benefit | What it means in practice |
+|---|---|
+| **Time savings** | Correction cycles that can take months are compressed into a much shorter, automated and supervised process. |
+| **Digital traceability instead of paper** | Grades, statuses, feedback, correction references and history are stored as structured digital records instead of bulky paper archives that consume space and are difficult to search. |
+| **Lower human cost** | Fewer hours and fewer people are required for repetitive scoring and grade consolidation, reducing the operational cost of each examination campaign. |
+| **Shorter correction duration** | Examinations can be processed in parallel and results consolidated continuously instead of waiting for sequential manual correction. |
+| **Fewer human errors** | Structured grading criteria, an independent scoring engine and bounds checking reduce calculation mistakes, inconsistencies and lost or misplaced copies. |
+| **Automated correction process** | The workflow — from examination and correction guide to student copies, AI analysis and validated grades — is orchestrated by the platform rather than by spreadsheets and manual handoffs. |
+| **Scalability** | The same workflow can handle a growing number of students, subjects and examination sessions without a proportional increase in manual effort. |
+| **Better use of teachers' expertise** | Teachers concentrate on reviewing ambiguous answers and validating results instead of spending most of their time on repetitive scoring. |
+
+Paper originals can still be retained according to each institution's policy. The platform adds a structured digital record of the correction process, making results easier to audit, compare and reuse.
+
+> The public demo demonstrates this workflow on a small scale. Large-scale processing, dedicated OCR, scanner integration and institutional deployment are part of the complete solution.
+
 ---
 
 ## How It Works
