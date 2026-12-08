@@ -258,16 +258,41 @@ EDU-CORRECT-AI is designed around modularity, extensibility and separation of re
 
 ## Architecture Diagrams
 
-The repository includes the following diagram sources, authored with [draw.io](https://app.diagrams.net) and stored as editable `.drawio` files:
+Each diagram is available as a PNG preview and as an editable draw.io source. Click **Open in draw.io** to load the source directly from this repository.
 
-| Diagram | Source |
-|---|---|
-| System architecture | [`docs/diagrams/system-architecture.drawio`](docs/diagrams/system-architecture.drawio) |
-| Examination correction workflow | [`docs/diagrams/correction-workflow.drawio`](docs/diagrams/correction-workflow.drawio) |
-| UML class diagram (business model) | `docs/class diagram [uml ].drawio` |
-| UML sequence diagram | [`docs/diagrams/correction-sequence.drawio`](docs/diagrams/correction-sequence.drawio) |
+### System Architecture
 
-Open any file directly in draw.io (browser or desktop app). To publish a PNG preview, use **File → Export as → PNG** in draw.io and save it next to the source file.
+[![Open in Draw.io](https://img.shields.io/badge/Open%20in%20Draw.io-blue?logo=diagrams.net)](https://app.diagrams.net/?url=https://raw.githubusercontent.com/dazergf/EDU-CORRECT-AI/main/docs/diagrams/system-architecture.drawio)
+
+[![System architecture](docs/diagrams/system-architecture.png)](docs/diagrams/system-architecture.png)
+
+Editable source: [`docs/diagrams/system-architecture.drawio`](docs/diagrams/system-architecture.drawio)
+
+### Correction Workflow
+
+[![Open in Draw.io](https://img.shields.io/badge/Open%20in%20Draw.io-blue?logo=diagrams.net)](https://app.diagrams.net/?url=https://raw.githubusercontent.com/dazergf/EDU-CORRECT-AI/main/docs/diagrams/correction-workflow.drawio)
+
+[![Correction workflow](docs/diagrams/correction-workflow.png)](docs/diagrams/correction-workflow.png)
+
+Editable source: [`docs/diagrams/correction-workflow.drawio`](docs/diagrams/correction-workflow.drawio)
+
+### Correction Sequence
+
+[![Open in Draw.io](https://img.shields.io/badge/Open%20in%20Draw.io-blue?logo=diagrams.net)](https://app.diagrams.net/?url=https://raw.githubusercontent.com/dazergf/EDU-CORRECT-AI/main/docs/diagrams/correction-sequence.drawio)
+
+[![Correction sequence](docs/diagrams/correction-sequence.png)](docs/diagrams/correction-sequence.png)
+
+Editable source: [`docs/diagrams/correction-sequence.drawio`](docs/diagrams/correction-sequence.drawio)
+
+### UML Class Diagram
+
+[![Open in Draw.io](https://img.shields.io/badge/Open%20in%20Draw.io-blue?logo=diagrams.net)](https://app.diagrams.net/?url=https://raw.githubusercontent.com/dazergf/EDU-CORRECT-AI/main/docs/class%20diagram%20%5Buml%20%5D.drawio)
+
+[![UML class diagram](docs/diagrams/class-diagram-uml.png)](docs/diagrams/class-diagram-uml.png)
+
+Editable source: [`docs/class diagram [uml ].drawio`](docs/class%20diagram%20%5Buml%20%5D.drawio)
+
+> The PNG previews are generated from the Draw.io sources. Regenerate them after editing a diagram so the preview and the source stay in sync.
 
 ## Demo Preview
 
@@ -311,7 +336,7 @@ EDU-CORRECT-AI/
 ├── tests/                # Pytest suite (SQLite for fast local runs, PostgreSQL in CI)
 ├── docs/
 │   ├── assets/           # Banner and future documentation assets
-│   ├── diagrams/         # Architecture, workflow and sequence diagram sources
+│   ├── diagrams/         # Architecture, workflow and sequence PNG previews + editable .drawio sources
 │   └── class diagram [uml ].drawio
 ├── uploads/              # Uploaded documents (local development)
 ├── Dockerfile
